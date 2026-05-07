@@ -1,0 +1,23 @@
+body{
+font-family: Arial;
+background-color:white;
+margin:0;
+}
+
+header{
+    background-color: rgba(69, 107, 11, 0.884);
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+nav{
+    background-color: rgba(69, 107, 11, 0.884);
+    text-align: center;
+    padding: 20px;
+}
+
+nav a{
+    color: black;
+    text-decoration:none;
+}

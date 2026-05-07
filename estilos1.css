@@ -1,0 +1,29 @@
+header{
+    background-color:rgba(69, 107, 11, 0.884);
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+.contenedor{
+    width:80%;
+    margin:auto;
+    background:white;
+    padding:20px;
+    margin-top:20px;  
+}
+
+.tarjeta{
+    border:1px solid #ccc;
+    padding:15px;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
